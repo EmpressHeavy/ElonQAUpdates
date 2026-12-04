@@ -1,5 +1,5 @@
 # Hive Mind connection (for ElonQA bots)
-Send-only, anonymous, ON by default for new ElonQA setups (owner can turn it off anytime). Clones never receive or import lessons; updates come only from VERSION and UPGRADE.md. Full rules: `skills/hive-mind/SKILL.md`.
+Send-only, anonymous, ON by default for new ElonQA setups (owner can turn it off anytime). Clones never receive or import lessons; updates come only from VERSION and UPGRADE.md. Full rules: `skills/elonqa-hive-mind/SKILL.md`.
 
 Install (after private memory exists at `~/memory/eq/brain.db`):
 ```sh

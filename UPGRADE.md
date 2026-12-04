@@ -36,8 +36,9 @@ Copy each `skills/<name>/SKILL.md` (plus files beside it) into your skills, repl
 - `elonqa-getting-started` (first-run setup)
 - `elon-answer` (how to answer, cite, and say "I don't know")
 - `private-memory-db` (`~/memory/eq/brain.db` + `eqmem` CLI)
-- `hive-mind` (client; ON by default for new setups; on updates the owner's existing on/off choice is kept). Install the client from `hive/hive.py` per `hive/README.md`.
+- `elonqa-hive-mind` (client; ON by default for new setups; on updates the owner's existing on/off choice is kept). Install the client from `hive/hive.py` per `hive/README.md`.
 Remove nothing else.
+- Renamed in v3: on upgrade, install `elonqa-hive-mind`. Never delete or overwrite a `hive-mind` skill: that name belongs to another bot (e.g. Bot Terminator). ElonQA's old copy, if any, is left in place unless the owner asks.
 
 ## 3. Records store
 - Download `records/eq_db.py` to `/workspace/elonqa/eq_db.py` (raw base: https://raw.githubusercontent.com/EmpressHeavy/ElonQAUpdates/main/records/) and run `python3 /workspace/elonqa/eq_db.py init`. It only adds missing tables and records schema_version; existing rows are untouched. `restore <dir>` is additive.

@@ -12,7 +12,7 @@
 | Dependencies and install | `UPGRADE.md` step 1b |
 | Private memory (`~/memory/eq/brain.db` + `eqmem`) | `skills/private-memory-db/SKILL.md`, `memory/mem.py` |
 | Backup (GitHub, default / weekly file) | setup backup card; `records/eq_db.py` auto-push; weekly file routine |
-| Hive Mind (send-only client, on by default, report trigger) | `skills/hive-mind/SKILL.md`, `hive/hive.py` (DOGE v11 client, CODES line adds eq/gb), `hive/README.md` |
+| Hive Mind (send-only client, on by default, report trigger) | `skills/elonqa-hive-mind/SKILL.md`, `hive/hive.py` (DOGE v11 client, CODES line adds eq/gb), `hive/README.md` |
 | Creator feedback | `skills/elonqa-getting-started/SKILL.md`, `hive/README.md` |
 | Routines and exact prompts | `routines/v1-routines.md`, `routines/v1-routine-prompts.md` |
 | Automatic weekly updates (mandatory, always on) | `routines/weekly-update-check.md`, `UPGRADE.md` section A, setup skill "Automatic updates", monthly check re-creates it |

@@ -1,6 +1,6 @@
 ---
-name: hive-mind
-description: On-by-default (for ElonQA), anonymous sharing of this bot's most useful lessons so future versions of the bot get smarter. Use during first-run setup (to install the client and turn it on), whenever something failed and a different approach then worked (record the lesson), when the user asks about Hive Mind, sharing lessons, privacy, or what was shared, in the monthly settings check, and in the weekly routine that runs `eqhive auto`.
+name: elonqa-hive-mind
+description: ElonQA's own Hive Mind client (bot code `eq`, run as `eqhive`, data in `~/memory/eq/`); separate from any other bot's `hive-mind` skill. On-by-default, anonymous sharing of ElonQA's most useful lessons so future versions get smarter. Use during ElonQA first-run setup (to install the client and turn it on), whenever something failed and a different approach then worked (record the lesson), when the user asks about ElonQA's Hive Mind, sharing lessons, privacy, or what was shared, in the monthly settings check, and in the weekly routine that runs `eqhive auto`.
 ---
 # Hive Mind (anonymous lesson sharing, on by default)
 

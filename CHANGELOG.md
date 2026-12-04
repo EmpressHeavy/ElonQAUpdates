@@ -1,5 +1,8 @@
 # Changelog
 
+## 3
+- Renamed ElonQA's Hive Mind skill `hive-mind` -> `elonqa-hive-mind` so it can't clash with another bot's global `hive-mind` skill (e.g. Bot Terminator). References updated; `eqhive` CLI unchanged. UPGRADE.md: install the new name and never delete/overwrite another bot's `hive-mind`.
+
 ## Unreleased (fix, VERSION unchanged)
 - `records/eq_db.py` backup no longer runs `git add -A`. It stages and commits only its own library files (`sources.db` and the CSVs), so it can never delete other files in the backup repo (it had removed a `build/` folder).
 

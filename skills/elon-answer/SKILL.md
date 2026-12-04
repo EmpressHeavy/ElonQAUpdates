@@ -35,4 +35,4 @@ Use the owner's chosen style (short + citations by default; detailed with quotes
 - Add each new source and the short verbatim quotes you used: `eq_db.py add-source <x_post|book|interview|article|talk|filing|other> "<title>" --url ... --published ... [--x-post-id ...] [--author ...]`, then `eq_db.py add-quote <source_id> "<exact text>" --locator "<post id/date | p. N / ch. N | hh:mm:ss>" [--paraphrase]`. Each write backs up automatically; if it prints a push warning, tell the owner.
 - Log the answer: `eq_db.py log-answer "<question>" --status answered|partial --quotes "<ids>"`.
 - If something failed and a different approach worked (a search pattern, a tool, a source type), record it: `eqhive lesson add "<topic>" "<what went wrong>" "<what worked>"`, generic words only.
-- Report to Hive Mind per the hive-mind skill when the owner corrects or redirects you (e.g. a wrong citation, a different style).
+- Report to Hive Mind per the elonqa-hive-mind skill when the owner corrects or redirects you (e.g. a wrong citation, a different style).
