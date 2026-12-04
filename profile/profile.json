@@ -6,6 +6,5 @@
   "avatarFile": "avatar.png",
   "avatarShape": "circle",
   "avatarColor": "blue",
-  "_avatar_todo": "TODO(Empress): avatar.png is not in the repo yet (no image supplied). See profile/AVATAR-TODO.md.",
   "_placeholders": "Generic for any owner. Upgrades may personalise wording with the owner's own name/time zone ({{OWNER_NAME}}, {{OWNER_TIME_ZONE}}) from setup answers; never anyone else's details."
 }

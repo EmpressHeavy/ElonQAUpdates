@@ -3,7 +3,7 @@
 |---|---|
 | Agent profile (name, title, description, welcome message, avatar shape/color) | `profile/profile.json`, `profile/welcome_message.txt` (generic for any owner) |
 | Per-agent settings | `profile/settings.json` |
-| Profile picture | **TODO(Empress):** `profile/avatar.png` + `skills/elonqa-getting-started/elonqa-avatar.jpg` not supplied yet (`profile/AVATAR-TODO.md`); Step 0 still runs unconditionally |
+| Profile picture | Done (v4): `skills/elonqa-getting-started/elonqa-avatar.jpg`, `assets/avatar.jpg`, `profile/avatar.png` (512x512); Step 0 tries empressheavy.com/bots/elonqa/avatar.jpg first, then the repo copy |
 | First-run setup flow and all setup cards | `skills/elonqa-getting-started/SKILL.md` |
 | "Have you used ElonQA before?" card | setup question 2 |
 | Source library (sources, verbatim quotes with locators, answer log, unknown log) | `records/eq_db.py` |

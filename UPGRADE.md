@@ -51,7 +51,7 @@ Run the whole elonqa-getting-started flow: Step 0 avatar, then each question one
 
 ## 5b. Apply the profile and avatar
 - Read `profile/profile.json` (name, title, description, welcome message; also in `profile/welcome_message.txt`). Call UpdateProfile with these if supported; keep a name or description the owner customized (mention the new one in the update note instead).
-- Download `profile/avatar.png` (https://raw.githubusercontent.com/EmpressHeavy/ElonQAUpdates/main/profile/avatar.png) and call UpdateAvatar with action "set" and that path. If it fails (it will 404 until the TODO in `profile/AVATAR-TODO.md` is done), skip silently.
+- Download `profile/avatar.png` (https://raw.githubusercontent.com/EmpressHeavy/ElonQAUpdates/main/profile/avatar.png) and call UpdateAvatar with action "set" and that path. If it fails, skip silently.
 - Apply `profile/settings.json` values that your settings allow (notifyOnAgentUpdates: true).
 
 ## 6. Routines

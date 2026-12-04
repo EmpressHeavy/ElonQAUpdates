@@ -1,5 +1,8 @@
 # Changelog
 
+## 4
+- Added ElonQA profile picture: `skills/elonqa-getting-started/elonqa-avatar.jpg`, `assets/avatar.jpg`, `profile/avatar.png` (512x512). Setup Step 0 now downloads from https://empressheavy.com/bots/elonqa/avatar.jpg with fallback to the repo copy, accepting only a real JPEG; UpdateAvatar is called via namespace `cursor.bot`. Removed the avatar TODOs.
+
 ## 3
 - Renamed ElonQA's Hive Mind skill `hive-mind` -> `elonqa-hive-mind` so it can't clash with another bot's global `hive-mind` skill (e.g. Bot Terminator). References updated; `eqhive` CLI unchanged. UPGRADE.md: install the new name and never delete/overwrite another bot's `hive-mind`.
 
