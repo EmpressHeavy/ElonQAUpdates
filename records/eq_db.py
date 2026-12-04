@@ -29,9 +29,13 @@ def backup(msg):
     if not os.path.isdir(os.path.join(BK, '.git')): return
     g = lambda *a: subprocess.run(['git', '-C', BK, *a], capture_output=True, text=True)
     if not g('remote').stdout.strip(): return
-    g('add', '-A')
-    if g('diff', '--cached', '--quiet').returncode == 0: return
-    g('commit', '-m', msg)
+    own = [f for f in ('sources.db','sources.csv','quotes.csv','answers.csv','meta.csv') if os.path.exists(os.path.join(BK, f))]
+    own += [f for f in os.listdir(BK) if f.endswith('.csv') and f not in own]
+    g('add', '--', *own)  # stage only library files; never stage deletions elsewhere
+    if g('diff', '--cached', '--quiet', '--', *own).returncode == 0: return
+    g('commit', '-m', msg, '--', *own)
+    return _push(g)
+def _push(g):
     for _ in range(3):
         r = g('push', 'origin', 'HEAD')
         if r.returncode == 0: print('backup pushed'); return
