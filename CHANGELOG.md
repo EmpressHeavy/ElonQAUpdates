@@ -1,7 +1,7 @@
 # Changelog
 
 ## 5
-- New profile picture (flat cartoon portrait in a green circle with question marks). `profile/avatar.png` (512x512) has transparent corners outside the circle; JPEG copies unchanged in format.
+- New profile picture (flat cartoon portrait with question marks). White corners filled with the circle's green so it is a solid green square in every copy: both JPEGs and a solid 512x512 `profile/avatar.png` (no transparency).
 
 ## 4
 - Added ElonQA profile picture: `skills/elonqa-getting-started/elonqa-avatar.jpg`, `assets/avatar.jpg`, `profile/avatar.png` (512x512). Setup Step 0 now downloads from https://empressheavy.com/bots/elonqa/avatar.jpg with fallback to the repo copy, accepting only a real JPEG; UpdateAvatar is called via namespace `cursor.bot`. Removed the avatar TODOs.
